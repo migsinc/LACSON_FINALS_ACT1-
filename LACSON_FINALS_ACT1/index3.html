@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile Page</title>
+    <link rel="stylesheet" href="style3.css">
+    
+    <script>
+        function validateForm() {
+            let name = document.forms["myForm"]["name"].value;
+            let email = document.forms["myForm"]["email"].value;
+
+            if (name == "" || email == "") {
+                alert("Please fill out all required fields");
+                return false;
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="profile">
+        <a href="https://web.facebook.com/migs.inc" target="_blank">
+            <img src="image/img.jpg" alt="Profile">
+        </a>
+        <h2>My Profile Page</h2>
+        <p>Simple student website project</p>
+    </div>
+
+    <section id="about">
+        <h3>About Me</h3>
+        <p>I am a student learning HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section id="skills">
+        <h3>Skills</h3>
+
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Beginner</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Beginner</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="contact">
+        <h3>Contact Me</h3>
+
+        <form name="myForm" onsubmit="return validateForm()">
+            <input type="text" name="name" placeholder="Your Name">
+            <input type="email" name="email" placeholder="Your Email">
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+</div>
+
+</body>
+</html>
